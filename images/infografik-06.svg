@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F3EDE0"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E4739"/>
+      <stop offset="100%" stop-color="#176A54"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C9B387" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F3D38A" letter-spacing="1.2">BAB 6 · SIHĀM AL-MUḤĀRIB</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#FFFFFF">Panah Sang Pejuang &amp; Rawatan Putus Asa</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5" fill="#DCEEE8">Pengajaran kisah simbolik Muḥārib, Usāmah, dan pembuat busur di puncak gunung.</text>
+  <text x="918" y="80" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="26" font-weight="700" fill="#F5D78E">سِهَامُ الْمُحَارِبِ وَشَرُّ الإِحْبَاطِ</text>
+  
+  <g>
+    <rect x="42.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">KISAH SIMBOLIK</text>
+    <text x="60.0" y="214.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Pertemuan Muḥārib &amp; Usāmah</text>
+    <text x="60.0" y="238.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Persamaan adab dan kefahaman fiqh dakwah</tspan><tspan x="60.0" dy="18">menyatukan jiwa-jiwa perindu kebangkitan di</tspan><tspan x="60.0" dy="18">medan sunyi.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BUSUR KAYU NAB‘</text>
+    <text x="508.0" y="214.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Persediaan &amp; Dendangan Azaz</text>
+    <text x="508.0" y="238.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Menyiapkan busur dan anak panah dengan zikir</tspan><tspan x="508.0" dy="18">serta keazaman golongan pertengahan (rijāl</tspan><tspan x="508.0" dy="18">al-wasaṭ).</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">SYARR AL-IḤBĀṬ</text>
+    <text x="60.0" y="416.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Racun Putus Asa</text>
+    <text x="60.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Keputusasaan lebih berbahaya daripada musuh</tspan><tspan x="60.0" dy="18">kerana ia melemahkan bidikan dan mendorong</tspan><tspan x="60.0" dy="18">pengosongan medan.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">WASIAT PENUTUP</text>
+    <text x="508.0" y="416.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Sabar dalam Bina Tamadun</text>
+    <text x="508.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Berpegang kepada perancangan menyeluruh dan</tspan><tspan x="508.0" dy="18">visi strategik; membina mengambil masa,</tspan><tspan x="508.0" dy="18">meruntuh itu mudah.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#D9CEB8" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#5A635E">Rujukan: Bab 6 — Sihām al-Muḥārib (hlm. 116–133)</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#135D4B">Web-PWA · @Nagieb.SY</text>
+</svg>

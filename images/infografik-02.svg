@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F3EDE0"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E4739"/>
+      <stop offset="100%" stop-color="#176A54"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C9B387" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F3D38A" letter-spacing="1.2">BAB 1 · RIWĀQ AL-KHAYĀL AL-ĪMĀNĪ</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#FFFFFF">Serambi Imaginasi Keimanan &amp; Sintesis</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5" fill="#DCEEE8">Bagaimana imaginasi terbimbing usul fiqh dan keindahan melahirkan ijtihad bernas.</text>
+  <text x="918" y="80" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="26" font-weight="700" fill="#F5D78E">رِوَاقُ الْخَيَالِ الإِيمَانِيِّ</text>
+  
+  <g>
+    <rect x="42.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">CABARAN PEMANGKIN</text>
+    <text x="60.0" y="214.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Melawan Kelesuan Fikri</text>
+    <text x="60.0" y="238.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Cabaran membangkitkan minda daripada</tspan><tspan x="60.0" dy="18">kejumudan untuk memerhati, membanding, dan</tspan><tspan x="60.0" dy="18">menganalisis.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">KHAYĀL IFTIRĀḌĪ</text>
+    <text x="508.0" y="214.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Medan Latihan Ijtihad</text>
+    <text x="508.0" y="238.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Imaginasi andaian yang dipandu lima syarat</tspan><tspan x="508.0" dy="18">logik usul (*al-manṭiq al-uṣūlī*) meneroka</tspan><tspan x="508.0" dy="18">hukum baharu.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">ALIRAN KEINDAHAN</text>
+    <text x="60.0" y="416.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Kelayakan Keputusan Sejahtera</text>
+    <text x="60.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Jiwa yang terdidik dengan keindahan memiliki</tspan><tspan x="60.0" dy="18">ketenangan dan imbangan untuk membuat</tspan><tspan x="60.0" dy="18">keputusan tepat.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">FIKR TARKĪBĪ</text>
+    <text x="508.0" y="416.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Menyatukan Cebisan Pandangan</text>
+    <text x="508.0" y="440.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Serpihan idea daripada pembacaan dan</tspan><tspan x="508.0" dy="18">pengalaman disatukan menjadi wawasan</tspan><tspan x="508.0" dy="18">strategik yang padu.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#D9CEB8" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#5A635E">Rujukan: Bab 1 — Riwāq al-Khayāl al-Īmānī (hlm. 4–19)</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#135D4B">Web-PWA · @Nagieb.SY</text>
+</svg>

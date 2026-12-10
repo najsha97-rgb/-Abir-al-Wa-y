@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "‘Abīr al-Wa‘y · عَبِيرُ الْوَعْيِ (Haruman Kesedaran)",
+  "short_name": "‘Abīr al-Wa‘y",
+  "description": "Aplikasi Web Progresif (PWA) bagi kitab ‘Abīr al-Wa‘y (عَبِيرُ الْوَعْيِ) dalam siri Iḥyā’ Fiqh al-Da‘wah karya Asy-Syeikh Muḥammad Aḥmad al-Rāsyid rahimahullah (133 halaman).",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "ltr",
+  "background_color": "#FCFBF7",
+  "theme_color": "#135D4B",
+  "lang": "ms",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Galeri Infografik & Kulit", "short_name": "Infografik", "url": "./?tab=infographic", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mutiara Kata Dwibahasa", "short_name": "Mutiara Kata", "url": "./?tab=quotes", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kuiz Kefahaman", "short_name": "Kuiz", "url": "./?tab=quiz", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
