@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abir-al-way-v3-polish';
+const CACHE_NAME = 'abir-al-way-v4-drawer';
 const CORE_ASSETS = [
   './',
   './index.html',
