@@ -98,7 +98,7 @@ window.ABIR_AL_WAY_DATA = {
       "num": "M",
       "pages": "hlm. 1–3 (3 hlm.)",
       "title": "Kulit & Mukadimah: Kedudukan ‘Abīr al-Wa‘y dalam Iḥyā’ Fiqh al-Da‘wah",
-      "desc": "Mukadimah menjelaskan bagaimana kitab *‘Abīr al-Wa‘y* melengkapkan keseluruhan siri *Iḥyā’ Fiqh al-Da‘wah* (daripada *al-Munṭalaq*, *al-Raqā’iq*, *al-Masār* hingga *Strategi Gerakan Kehidupan*) dengan peringatan bahawa kemajuan politik, jihad, dan media tetap memerlukan bekalan penyucian hati serta tarbiah di mihrab.",
+      "desc": "Mukadimah menjelaskan bagaimana buku *‘Abīr al-Wa‘y* melengkapkan keseluruhan siri *Iḥyā’ Fiqh al-Da‘wah* (daripada *al-Munṭalaq*, *al-Raqā’iq*, *al-Masār* hingga *Strategi Gerakan Kehidupan*) dengan peringatan bahawa kemajuan politik, jihad, dan media tetap memerlukan bekalan penyucian hati serta tarbiah di mihrab.",
       "targetCh": 0,
       "targetSt": 0
     },
@@ -207,7 +207,7 @@ window.ABIR_AL_WAY_DATA = {
       "author": "Muḥammad Aḥmad al-Rāsyid rahimahullah",
       "pageRange": "hlm. 1–3 (3 hlm.)",
       "chapterSummary": {
-        "overview": "Mukadimah menjelaskan bagaimana kitab *‘Abīr al-Wa‘y* melengkapkan keseluruhan siri *Iḥyā’ Fiqh al-Da‘wah* (daripada *al-Munṭalaq*, *al-Raqā’iq*, *al-Masār* hingga *Strategi Gerakan Kehidupan*) dengan peringatan bahawa kemajuan politik, jihad, dan media tetap memerlukan bekalan penyucian hati serta tarbiah di mihrab.",
+        "overview": "Mukadimah menjelaskan bagaimana buku *‘Abīr al-Wa‘y* melengkapkan keseluruhan siri *Iḥyā’ Fiqh al-Da‘wah* (daripada *al-Munṭalaq*, *al-Raqā’iq*, *al-Masār* hingga *Strategi Gerakan Kehidupan*) dengan peringatan bahawa kemajuan politik, jihad, dan media tetap memerlukan bekalan penyucian hati serta tarbiah di mihrab.",
         "highlights": [
           "Setiap kitab dalam siri *Iḥyā’ Fiqh al-Da‘wah* memikul fungsi khusus: sama ada mengasaskan makna baharu atau menambah hujah serta contoh.",
           "Para da‘i yang sibuk dalam politik, jihad, dan media lebih berhajat kepada penyucian niat serta kesedaran hati berbanding masa permulaan."
@@ -266,11 +266,11 @@ window.ABIR_AL_WAY_DATA = {
             },
             {
               "type": "p",
-              "text": "Mazhab fiqh dakwah pula memerlukan pengasasan usul (*ta’ṣīl*) dan pengembalian seluruh isu kontemporari kita kepada pandangan golongan salaf serta generasi fuqaha kurun-kurun awal; justeru kitab *Uṣūl al-Iftā’ wa al-Ijtihād fī Naẓariyyāt Fiqh al-Da‘wah* dikhususkan bagi tugasan ini, dan ia telah menyempurnakannya dengan tuntas, segala puji bagi Allah SWT."
+              "text": "Mazhab fiqh dakwah pula memerlukan pengasasan usul (*ta’ṣīl*) dan pengembalian seluruh isu kontemporari kita kepada pandangan golongan salaf serta generasi fuqaha kurun-kurun awal; justeru buku *Uṣūl al-Iftā’ wa al-Ijtihād fī Naẓariyyāt Fiqh al-Da‘wah* dikhususkan bagi tugasan ini, dan ia telah menyempurnakannya dengan tuntas, segala puji bagi Allah SWT."
             },
             {
               "type": "p",
-              "text": "Fiqh perancangan dakwah dan gerak kerja Islam secara umum pula telah digembleng penyediaannya oleh kitab *al-Masār*, *Ru’an Takhṭīṭiyyah*, *Manhaj al-Tarbiyah al-Da‘wiyyah*, serta sebahagian daripada *Rasā’il al-‘Ayn*."
+              "text": "Fiqh perancangan dakwah dan gerak kerja Islam secara umum pula telah digembleng penyediaannya oleh buku *al-Masār*, *Ru’an Takhṭīṭiyyah*, *Manhaj al-Tarbiyah al-Da‘wiyyah*, serta sebahagian daripada *Rasā’il al-‘Ayn*."
             },
             {
               "type": "p",
@@ -278,7 +278,7 @@ window.ABIR_AL_WAY_DATA = {
             },
             {
               "type": "p",
-              "text": "Kitab *al-Fiqh al-Lāhib* pula menyingkap keserasian pemikiran politik dakwah kontemporari dengan ijtihad-ijtihad Imām al-Ḥaramayn al-Juwainī rahimahullah."
+              "text": "Buku *al-Fiqh al-Lāhib* pula menyingkap keserasian pemikiran politik dakwah kontemporari dengan ijtihad-ijtihad Imām al-Ḥaramayn al-Juwainī rahimahullah."
             },
             {
               "type": "p",
@@ -4692,7 +4692,7 @@ window.ABIR_AL_WAY_DATA = {
             },
             {
               "type": "p",
-              "text": "(2) Ungkapan para fuqaha, sasterawan, dan pemberi nasihat dalam melakarkan gambaran mukmin yang paling ideal tidak bererti merendah-rendahkan mukmin yang berada di bawah darjat kesempurnaan itu, daripada kalangan mereka yang memiliki satu pertiga atau separuh daripadanya; kerana gambaran sempurna tersebut hanya dipancangkan sebagai sasaran, dan pada setiap orang yang berjalan serta berusaha untuk mencapainya terdapat keberkatan. Secara keseluruhannya kita adalah (orang-orang yang baik, tanpa rasa bangga diri)—ungkapan ini merupakan tajuk fasal terakhir dalam kitab *al-‘Awā’iq*, dan ia dibawa dalam konteks ini—justeru tidak wajar kita mencela diri sendiri dan berlebih-lebihan dalam mendakwa kelemahan, bahkan kita masih berada pada darjat yang mengiringi darjat para malaikat, walau sebanyak mana pun kita mengesan punca-punca kekerasan dalam hati. Di setiap penjuru politik memang terdapat asap, bara api penempa, dan jelaga; maka jika pakaian luar kita tercemar, hal itu tidak bermakna hati sanubari turut tercemar. Sewajarnyalah orang yang mendirikan majlis ratapan di rumah kita sambil menangisi tarbiah agar merujuk kembali fasal terakhir kitab *al-‘Awā’iq* ini—bahkan wajib—supaya hilang waswasnya."
+              "text": "(2) Ungkapan para fuqaha, sasterawan, dan pemberi nasihat dalam melakarkan gambaran mukmin yang paling ideal tidak bererti merendah-rendahkan mukmin yang berada di bawah darjat kesempurnaan itu, daripada kalangan mereka yang memiliki satu pertiga atau separuh daripadanya; kerana gambaran sempurna tersebut hanya dipancangkan sebagai sasaran, dan pada setiap orang yang berjalan serta berusaha untuk mencapainya terdapat keberkatan. Secara keseluruhannya kita adalah (orang-orang yang baik, tanpa rasa bangga diri)—ungkapan ini merupakan tajuk fasal terakhir dalam buku *al-‘Awā’iq*, dan ia dibawa dalam konteks ini—justeru tidak wajar kita mencela diri sendiri dan berlebih-lebihan dalam mendakwa kelemahan, bahkan kita masih berada pada darjat yang mengiringi darjat para malaikat, walau sebanyak mana pun kita mengesan punca-punca kekerasan dalam hati. Di setiap penjuru politik memang terdapat asap, bara api penempa, dan jelaga; maka jika pakaian luar kita tercemar, hal itu tidak bermakna hati sanubari turut tercemar. Sewajarnyalah orang yang mendirikan majlis ratapan di rumah kita sambil menangisi tarbiah agar merujuk kembali fasal terakhir buku *al-‘Awā’iq* ini—bahkan wajib—supaya hilang waswasnya."
             },
             {
               "type": "p",
@@ -4790,7 +4790,7 @@ window.ABIR_AL_WAY_DATA = {
             },
             {
               "type": "p",
-              "text": "Persoalan dalam perancangan dan gerak kerja yang maju ini telah pun dihuraikan dalam kitab *Ṣinā‘at al-Ḥayāh*. Sesiapa yang meyakini gagasan *Ṣinā‘at al-Ḥayāh*, dia diizinkan memahami makna pemajuan gerak kerja dakwah dengan meraih kesetiaan dan melangkaui prinsip ketaatan yang hanya diperlukan untuk membina kelompok teratur semata-mata. Adapun khalayak ramai dan majoriti masyarakat umum, amat sukar untuk kita menuntut ketaatan daripada mereka kerana jiwa mereka tidak dipersiapkan untuk itu; malah kita tidak berhajat kepada ketaatan penuh mereka, sebaliknya kita hanya memohon kesetiaan mereka, sokongan mereka kepada kita, undi mereka untuk kita, serta kepercayaan mereka terhadap kita. Hal itu sudah memadai untuk memenangkan kita dari segi politik, dan daripada kedudukan berkuasa itulah kita menyempurnakan usaha islah dan perubahan. Apabila keadaannya sedemikian rupa, maka amalan politik terbuka yang merangkumi wacana media dan kaedah menarik sokongan massa menjadi satu keperluan mendesak demi kelangsungan gerak kerja dakwah dan mengelakkan kelesuan. Pencapaian kesetiaan yang meluas dalam keadaan ini merupakan keuntungan dakwah yang wajar dibayar dengan sebahagian harga dalam bentuk kelemahan tarbiah. Sekali lagi kami tegaskan bahawa kami tidaklah menyengajakan hal itu sehingga mengundang kemarahan ahli tarbiah ke atas kami; sebaliknya ia hanyalah kesan sampingan daripada perancangan yang tepat, lalu kita merawatnya dengan cara yang wajar—bukan merawatnya dengan meninggalkan politik—sedangkan rasa kesegaran jiwa yang bakal bertapak di dalam hati seluruh da‘i, baik pemimpin mahupun yang dipimpin, hasil sokongan padu masyarakat di sekeliling mereka akan menjadi pengganti yang sepadan bagi kesegaran rohani yang terhasil daripada tarbiah dan kehidupan masjid. Para perancang dakwah hari ini menyedari bahawa teori gerak kerja individu (*al-‘amal al-fardī*) tidak lagi memadai walau bagaimana tepat sekalipun, dan bahawa hubungan dua hala merupakan asas, namun hasilnya terhad serta sempit; ia telah pun dimanfaatkan untuk membina teras dakwah di setiap negara atau mewariskan pengalaman dakwah kepada kader yang dipersiapkan untuk menjadi pemimpin. Adapun persaingan politik pada peringkat dakwah yang lebih maju memerlukan penampilan para pemimpin, keterbukaan gerak kerja, penubuhan institusi, serta suara media yang lantang demi meraih kesetiaan yang meluas."
+              "text": "Persoalan dalam perancangan dan gerak kerja yang maju ini telah pun dihuraikan dalam buku *Ṣinā‘at al-Ḥayāh*. Sesiapa yang meyakini gagasan *Ṣinā‘at al-Ḥayāh*, dia diizinkan memahami makna pemajuan gerak kerja dakwah dengan meraih kesetiaan dan melangkaui prinsip ketaatan yang hanya diperlukan untuk membina kelompok teratur semata-mata. Adapun khalayak ramai dan majoriti masyarakat umum, amat sukar untuk kita menuntut ketaatan daripada mereka kerana jiwa mereka tidak dipersiapkan untuk itu; malah kita tidak berhajat kepada ketaatan penuh mereka, sebaliknya kita hanya memohon kesetiaan mereka, sokongan mereka kepada kita, undi mereka untuk kita, serta kepercayaan mereka terhadap kita. Hal itu sudah memadai untuk memenangkan kita dari segi politik, dan daripada kedudukan berkuasa itulah kita menyempurnakan usaha islah dan perubahan. Apabila keadaannya sedemikian rupa, maka amalan politik terbuka yang merangkumi wacana media dan kaedah menarik sokongan massa menjadi satu keperluan mendesak demi kelangsungan gerak kerja dakwah dan mengelakkan kelesuan. Pencapaian kesetiaan yang meluas dalam keadaan ini merupakan keuntungan dakwah yang wajar dibayar dengan sebahagian harga dalam bentuk kelemahan tarbiah. Sekali lagi kami tegaskan bahawa kami tidaklah menyengajakan hal itu sehingga mengundang kemarahan ahli tarbiah ke atas kami; sebaliknya ia hanyalah kesan sampingan daripada perancangan yang tepat, lalu kita merawatnya dengan cara yang wajar—bukan merawatnya dengan meninggalkan politik—sedangkan rasa kesegaran jiwa yang bakal bertapak di dalam hati seluruh da‘i, baik pemimpin mahupun yang dipimpin, hasil sokongan padu masyarakat di sekeliling mereka akan menjadi pengganti yang sepadan bagi kesegaran rohani yang terhasil daripada tarbiah dan kehidupan masjid. Para perancang dakwah hari ini menyedari bahawa teori gerak kerja individu (*al-‘amal al-fardī*) tidak lagi memadai walau bagaimana tepat sekalipun, dan bahawa hubungan dua hala merupakan asas, namun hasilnya terhad serta sempit; ia telah pun dimanfaatkan untuk membina teras dakwah di setiap negara atau mewariskan pengalaman dakwah kepada kader yang dipersiapkan untuk menjadi pemimpin. Adapun persaingan politik pada peringkat dakwah yang lebih maju memerlukan penampilan para pemimpin, keterbukaan gerak kerja, penubuhan institusi, serta suara media yang lantang demi meraih kesetiaan yang meluas."
             },
             {
               "type": "p",
@@ -6549,8 +6549,8 @@ window.ABIR_AL_WAY_DATA = {
     {
       "id": "inf-01",
       "src": "./images/infografik-01.svg",
-      "title": "Peta Induk Kitab ‘Abīr al-Wa‘y (Mukadimah & 6 Bab)",
-      "caption": "Struktur keseluruhan kitab *‘Abīr al-Wa‘y* karya Muḥammad Aḥmad al-Rāsyid rahimahullah merangkumi Mukadimah dan 6 bab utama (133 halaman, 21 subtopik).",
+      "title": "Peta Induk Buku ‘Abīr al-Wa‘y (Mukadimah & 6 Bab)",
+      "caption": "Struktur keseluruhan buku *‘Abīr al-Wa‘y* karya Muḥammad Aḥmad al-Rāsyid rahimahullah merangkumi Mukadimah dan 6 bab utama (133 halaman, 21 subtopik).",
       "targetCh": 0,
       "targetSt": 0
     },
@@ -6597,8 +6597,8 @@ window.ABIR_AL_WAY_DATA = {
     {
       "id": "inf-07",
       "src": "./images/cover-abir.png",
-      "title": "Kulit Rasmi Kitab: ‘Abīr al-Wa‘y (عَبِيرُ الْوَعْيِ)",
-      "caption": "Imbasan kulit hadapan naskhah asal kitab *‘Abīr al-Wa‘y* dalam siri *Iḥyā’ Fiqh al-Da‘wah* (133 halaman).",
+      "title": "Kulit Rasmi Buku: ‘Abīr al-Wa‘y (عَبِيرُ الْوَعْيِ)",
+      "caption": "Imbasan kulit hadapan naskhah asal buku *‘Abīr al-Wa‘y* dalam siri *Iḥyā’ Fiqh al-Da‘wah* (133 halaman).",
       "targetCh": 0,
       "targetSt": 0
     }
@@ -6614,7 +6614,7 @@ window.ABIR_AL_WAY_DATA = {
       "id": "qt-m-2",
       "section": "Mukadimah (hlm. 1)",
       "ar": "وَكَشَفَ «الْفِقْهُ اللَّاهِبُ» عَنْ تَوَافُقِ الْفِكْرِ السِّيَاسِيِّ الدَّعَوِيِّ الْمُعَاصِرِ مَعَ اجْتِهَادَاتِ إِمَامِ الْحَرَمَيْنِ الْجُوَيْنِيِّ.",
-      "bm": "Kitab *al-Fiqh al-Lāhib* pula menyingkap keserasian pemikiran politik dakwah kontemporari dengan ijtihad-ijtihad Imām al-Ḥaramayn al-Juwainī rahimahullah."
+      "bm": "Buku *al-Fiqh al-Lāhib* pula menyingkap keserasian pemikiran politik dakwah kontemporari dengan ijtihad-ijtihad Imām al-Ḥaramayn al-Juwainī rahimahullah."
     },
     {
       "id": "qt-m-3",
@@ -7063,7 +7063,7 @@ window.ABIR_AL_WAY_DATA = {
       "q": "Tentukan **Betul** atau **Salah** berdasarkan Mukadimah *‘Abīr al-Wa‘y*:",
       "items": [
         {
-          "statement": "Kitab ini mengajak jiwa membumbung tinggi bersama cita-cita luhur ketika materialisme cuba menarik ke dasar paling rendah.",
+          "statement": "Buku ini mengajak jiwa membumbung tinggi bersama cita-cita luhur ketika materialisme cuba menarik ke dasar paling rendah.",
           "answer": true
         },
         {
@@ -7082,7 +7082,7 @@ window.ABIR_AL_WAY_DATA = {
       "subRef": "0.0",
       "type": "fill",
       "q": "Lengkapkan rumusan fungsi tarbiah daripada Mukadimah *‘Abīr al-Wa‘y*:",
-      "template": "Tarbiah ialah fungsi {0} yang tidak wajar dilupakan; dan kitab ini menyeru jiwa agar terbang tinggi menolak belenggu {1}.",
+      "template": "Tarbiah ialah fungsi {0} yang tidak wajar dilupakan; dan buku ini menyeru jiwa agar terbang tinggi menolak belenggu {1}.",
       "blanks": [
         {
           "options": [
@@ -7576,7 +7576,7 @@ window.ABIR_AL_WAY_DATA = {
         "Kesemua i, ii, iii dan iv"
       ],
       "answer": 3,
-      "explain": "Kesemua keempat-empat unsur ini membentuk alur simbolik penutup kitab *‘Abīr al-Wa‘y*."
+      "explain": "Kesemua keempat-empat unsur ini membentuk alur simbolik penutup buku *‘Abīr al-Wa‘y*."
     },
     {
       "chapterGroup": "b6",
@@ -8081,7 +8081,7 @@ window.ABIR_AL_WAY_DATA = {
     {
       "era": "moden",
       "dates": "1938–2024 M",
-      "citations": "Pengarang Keseluruhan Kitab",
+      "citations": "Pengarang Keseluruhan Buku",
       "nameAr": "مُحَمَّد أَحْمَد الرَّاشِد",
       "name": "Muḥammad Aḥmad al-Rāsyid",
       "field": "Fiqh al-Da‘wah, Tarbiah Haraki & Sastera Islam",

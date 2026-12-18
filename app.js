@@ -1012,7 +1012,7 @@
             <div class="exec-umkn-callout">
               <div>
                 <strong>Sumbangan Utama kepada Ummah Fadhilah (UM), Kuasa Nasional (KN) &amp; Peradaban Baru Islam (PBI)</strong>
-                <span>Lihat pemetaan peranan kitab ‘Abīr al-Wa‘y dalam pembinaan hati, pemikiran kreatif, dan ketahanan medan.</span>
+                <span>Lihat pemetaan peranan buku ‘Abīr al-Wa‘y dalam pembinaan hati, pemikiran kreatif, dan ketahanan medan.</span>
               </div>
               <button type="button" class="ctrl-btn primary" id="execOpenPeradabanBtn">${svgIcon('i-globe', 'ic ic-sm')} Terokai UM · KN · PBI</button>
             </div>
@@ -1048,7 +1048,7 @@
         `;
       }
     } else {
-      html += `<h3 class="sub-section-title">Semua ${DATA.meta.totalSubtopics} Ringkasan &amp; Intipati Subtopik Kitab ‘Abīr al-Wa‘y</h3>`;
+      html += `<h3 class="sub-section-title">Semua ${DATA.meta.totalSubtopics} Ringkasan &amp; Intipati Subtopik Buku ‘Abīr al-Wa‘y</h3>`;
     }
 
     const items = [];
@@ -1218,6 +1218,12 @@
           ${p.actionKeys.map(k => `<li>${formatRichSnippet(k)}</li>`).join('')}
         </ul>
       </div>
+      <div class="doc-download-row" style="margin-top:0.25rem;">
+        <a href="./Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_PBI.pdf" target="_blank" rel="noopener" class="doc-pill-btn gold">
+          ${svgIcon('i-file', 'ic ic-sm')}
+          <span><strong>Dokumen Am PDF (.pdf · 425 KB)</strong><small>Gagasan Ummah Fadhilah, Kuasa Nasional &amp; Peradaban Baru Islam</small></span>
+        </a>
+      </div>
       <div class="panel-footer-nav panel-footer-modal">
         <button type="button" class="ctrl-btn" id="peradabanHomeBtn" title="Tutup &amp; Kembali ke Paparan Utama (Home)" aria-label="Kembali ke Paparan Utama (Home)">
           ${svgIcon('i-home', 'ic')} Home
@@ -1285,7 +1291,7 @@
 
     body.innerHTML = `
       <div class="translit-intro">
-        <h2>Piawaian Transliterasi Arab–Rumi <em>Kitab ‘Abīr al-Wa‘y</em></h2>
+        <h2>Piawaian Transliterasi Arab–Rumi <em>Buku ‘Abīr al-Wa‘y</em></h2>
         <p>Aplikasi ini menggunakan sistem transliterasi ilmiah <strong>Akademik Nusantara / JAKIM–DBP</strong> (berasaskan jadual Library of Congress dengan penyesuaian konsonan Melayu seperti <strong>sy</strong> bagi <em>ش</em>), supaya bacaan sebutan istilah Arab, nama tokoh ulama serta judul kitab dan buku kekal tepat serta seragam dari Mukadimah hingga Bab 6.</p>
       </div>
 
@@ -1341,7 +1347,7 @@
 
   /* ================== QUOTES, GLOSSARY, QUIZ, FOOTNOTES ================== */
   const QUOTE_GROUPS = [
-    { id: 'm', short: 'Mukadimah', label: 'Mukadimah · Pengenalan Kitab', pages: 'hlm. 1–3', prefix: 'Mukadimah' },
+    { id: 'm', short: 'Mukadimah', label: 'Mukadimah · Pengenalan Buku', pages: 'hlm. 1–3', prefix: 'Mukadimah' },
     { id: 'b1', short: 'Bab 1', label: 'Bab 1 · Riwāq al-Khayāl al-Īmānī', pages: 'hlm. 4–19', prefix: 'Bab 1' },
     { id: 'b2', short: 'Bab 2', label: 'Bab 2 · Futūḥ al-Ḥubb', pages: 'hlm. 20–49', prefix: 'Bab 2' },
     { id: 'b3', short: 'Bab 3', label: 'Bab 3 · Mīzān al-Taṣāḥub', pages: 'hlm. 50–81', prefix: 'Bab 3' },
@@ -1517,7 +1523,7 @@
         if (!item) return;
         const arTxt = state.showTashkil ? item.ar : stripTashkil(item.ar);
         const ref = item.section ? ` (${item.section})` : '';
-        const textToCopy = `${arTxt}\n\n«${item.bm}»\n— Kitab ‘Abīr al-Wa‘y${ref}`;
+        const textToCopy = `${arTxt}\n\n«${item.bm}»\n— Buku ‘Abīr al-Wa‘y${ref}`;
         let copied = false;
         try {
           if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1605,7 +1611,7 @@
   }
 
   const QUIZ_GROUPS = [
-    { id: 'm', short: 'Mukadimah', label: 'Mukadimah · Pengenalan Kitab', chIdx: 0 },
+    { id: 'm', short: 'Mukadimah', label: 'Mukadimah · Pengenalan Buku', chIdx: 0 },
     { id: 'b1', short: 'Bab 1', label: 'Bab 1 · Riwāq al-Khayāl al-Īmānī', chIdx: 1 },
     { id: 'b2', short: 'Bab 2', label: 'Bab 2 · Futūḥ al-Ḥubb', chIdx: 2 },
     { id: 'b3', short: 'Bab 3', label: 'Bab 3 · Mīzān al-Taṣāḥub', chIdx: 3 },
@@ -1633,7 +1639,7 @@
   }
 
   const QUIZ_DASH_CARDS = [
-    { id: 'm', part: 'all', short: 'Mukadimah', label: 'Kulit & Mukadimah Kitab' },
+    { id: 'm', part: 'all', short: 'Mukadimah', label: 'Kulit & Mukadimah Buku' },
     { id: 'b1', part: 'all', short: 'Bab 1', label: 'Riwāq al-Khayāl al-Īmānī' },
     { id: 'b2', part: 'all', short: 'Bab 2', label: 'Futūḥ al-Ḥubb fī Bilād al-Aḥzān' },
     { id: 'b3', part: 'all', short: 'Bab 3', label: 'Mīzān al-Taṣāḥub wa Watīrat al-Akhlāq' },
@@ -2931,7 +2937,7 @@
       if (subBar) subBar.hidden = true;
       if (activeBox) activeBox.hidden = true;
       box.hidden = false;
-      box.innerHTML = '<div class="empty-state">Slot Kuiz Kefahaman Kitab ‘Abīr al-Wa‘y sedia diisi setelah selesai terjemahan dan pengesahan soalan setiap Risalah.</div>';
+      box.innerHTML = '<div class="empty-state">Slot Kuiz Kefahaman Buku ‘Abīr al-Wa‘y sedia diisi setelah selesai terjemahan dan pengesahan soalan setiap Risalah.</div>';
       if (footerNav) footerNav.innerHTML = '';
       return;
     }

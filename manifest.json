@@ -2,7 +2,7 @@
   "id": "./",
   "name": "‘Abīr al-Wa‘y · عَبِيرُ الْوَعْيِ (Haruman Kesedaran)",
   "short_name": "‘Abīr al-Wa‘y",
-  "description": "Aplikasi Web Progresif (PWA) bagi kitab ‘Abīr al-Wa‘y (عَبِيرُ الْوَعْيِ) dalam siri Iḥyā’ Fiqh al-Da‘wah karya Asy-Syeikh Muḥammad Aḥmad al-Rāsyid rahimahullah (133 halaman).",
+  "description": "Aplikasi Web Progresif (PWA) bagi buku ‘Abīr al-Wa‘y (عَبِيرُ الْوَعْيِ) dalam siri Iḥyā’ Fiqh al-Da‘wah karya Asy-Syeikh Muḥammad Aḥmad al-Rāsyid rahimahullah (133 halaman).",
   "start_url": "./",
   "display": "standalone",
   "orientation": "any",
