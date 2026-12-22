@@ -1,9 +1,9 @@
-const CACHE_NAME = 'abir-al-way-v4-drawer-r2-pbi-buku-infaq-v2-softdark2-sb1-tb6';
+const CACHE_NAME = 'abir-al-way-v7-calm1';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
-  './styles.css',
+  './styles.css?v=7_calm1',
   './app.js',
   './data.js',
   './manifest.json',
