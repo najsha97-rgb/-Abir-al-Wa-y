@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abir-al-way-v7-calm1';
+const CACHE_NAME = 'abir-al-way-v7-calm1-infaqmodal';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
