@@ -341,23 +341,27 @@
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background: url('./images/hero-bg.jpg?v=3_polish') center top / cover no-repeat;
-    opacity: 0.72;
+    background:
+      linear-gradient(155deg, rgba(252, 248, 242, 0.56) 0%, rgba(246, 238, 240, 0.42) 52%, rgba(242, 249, 247, 0.24) 100%),
+      url('./images/Masjid_Bukhari_Harum.jpg?v=2') center 78% / cover no-repeat;
+    opacity: 0.84;
   }
   :root[data-theme="dark"] body::before {
     background-image:
-      linear-gradient(155deg, rgba(48, 33, 88, 0.61) 0%, rgba(44, 31, 77, 0.47) 54%, rgba(53, 36, 85, 0.33) 100%),
-      url('./images/hero-bg-dark.jpg?v=3_polish');
-    opacity: 0.78;
-    filter: saturate(0.95) brightness(0.96);
+      linear-gradient(155deg, rgba(16, 40, 35, 0.44) 0%, rgba(36, 23, 33, 0.26) 54%, rgba(18, 44, 38, 0.08) 100%),
+      url('./images/Masjid_Bukhari_Harum.jpg?v=2');
+    background-position: center 78%;
+    opacity: 0.84;
+    filter: saturate(1.06) brightness(1.02);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not([data-theme="sepia"]) body::before {
       background-image:
-        linear-gradient(155deg, rgba(35, 24, 65, 0.67) 0%, rgba(31, 22, 55, 0.53) 54%, rgba(39, 27, 63, 0.39) 100%),
-        url('./images/hero-bg-dark.jpg?v=3_polish');
-      opacity: 0.78;
-      filter: saturate(0.95) brightness(0.96);
+        linear-gradient(155deg, rgba(16, 40, 35, 0.46) 0%, rgba(36, 23, 33, 0.28) 54%, rgba(18, 44, 38, 0.10) 100%),
+        url('./images/Masjid_Bukhari_Harum.jpg?v=2');
+      background-position: center 78%;
+      opacity: 0.84;
+      filter: saturate(1.06) brightness(1.02);
     }
   }
 
@@ -1000,8 +1004,8 @@
   .hero-photo-bg {
     position: absolute;
     inset: -2%;
-    background: url('./images/hero-bg.jpg?v=3_polish') center top / cover no-repeat;
-    opacity: 0.94;
+    background: url('./images/Masjid_Bukhari_Harum.jpg?v=2') center 45% / cover no-repeat;
+    opacity: 0.96;
     mask-image: none;
     pointer-events: none;
     will-change: transform;
@@ -1011,29 +1015,46 @@
     position: absolute;
     inset: 0;
     background: linear-gradient(
-      90deg,
-      color-mix(in srgb, var(--surface) 18%, transparent) 0%,
-      color-mix(in srgb, var(--surface) 56%, transparent) 24%,
-      color-mix(in srgb, var(--surface) 52%, transparent) 48%,
-      color-mix(in srgb, var(--surface) 12%, transparent) 66%,
+      96deg,
+      rgba(253, 249, 243, 0.84) 0%,
+      rgba(252, 246, 242, 0.64) 34%,
+      rgba(250, 245, 241, 0.28) 58%,
       transparent 78%
     );
     pointer-events: none;
   }
   :root[data-theme="dark"] .hero-photo-bg {
     background-image:
-      linear-gradient(125deg, rgba(49, 33, 88, 0.65) 0%, rgba(45, 32, 79, 0.45) 52%, rgba(53, 35, 86, 0.23) 100%),
-      url('./images/hero-bg-dark.jpg?v=3_polish');
-    opacity: 0.94;
+      linear-gradient(98deg, rgba(12, 34, 29, 0.72) 0%, rgba(28, 22, 30, 0.42) 44%, rgba(16, 40, 35, 0.05) 72%),
+      url('./images/Masjid_Bukhari_Harum.jpg?v=2');
+    background-position: center 45%;
+    opacity: 0.98;
     filter: none;
+  }
+  :root[data-theme="dark"] .hero::after {
+    background: linear-gradient(
+      96deg,
+      rgba(10, 29, 25, 0.62) 0%,
+      rgba(26, 20, 28, 0.26) 44%,
+      transparent 72%
+    );
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not([data-theme="sepia"]) .hero-photo-bg {
       background-image:
-        linear-gradient(125deg, rgba(37, 24, 65, 0.71) 0%, rgba(32, 23, 57, 0.51) 52%, rgba(39, 26, 64, 0.29) 100%),
-        url('./images/hero-bg-dark.jpg?v=3_polish');
-      opacity: 0.94;
+        linear-gradient(98deg, rgba(12, 34, 29, 0.74) 0%, rgba(28, 22, 30, 0.44) 44%, rgba(16, 40, 35, 0.06) 72%),
+        url('./images/Masjid_Bukhari_Harum.jpg?v=2');
+      background-position: center 45%;
+      opacity: 0.98;
       filter: none;
+    }
+    :root:not([data-theme="light"]):not([data-theme="sepia"]) .hero::after {
+      background: linear-gradient(
+        96deg,
+        rgba(10, 29, 25, 0.64) 0%,
+        rgba(26, 20, 28, 0.28) 44%,
+        transparent 72%
+      );
     }
   }
   .hero-geo-bg {
@@ -4017,40 +4038,94 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
 }
 /* === END_FOOTER_SPLIT_TRANSPARENT_QR_V1 === */
 
-/* === TWO_TONE_MAIN_SIDEBAR_CALM_V4 (Deep Coastal Teal-Slate + Muted Dusk-Plum) === */
+/* === TWO_TONE_MAIN_SIDEBAR_HARUM_V5 (Botanical Teal-Emerald + Rose-Burgundy + Apricot Honey Gold) === */
 :root {
-  --bg-light: #f1f6f6;
-  --bg-dark: #132226;
+  --bg-light: #f6f3ee;
+  --bg-dark: #14332d;
   --surface-light: #fffdf9;
-  --surface-dark: #163034;
-  --surface-alt-light: #e5e2ee;
-  --surface-alt-dark: #2c2136;
-  --surface-elevated-light: #f5f9f9;
-  --surface-elevated-dark: #1d3c41;
-  --primary-light: #0f766e;
-  --primary-dark: #5eead4;
-  --primary-soft-light: #e3f4f2;
-  --primary-soft-dark: #193e3c;
-  --btn-active-bg-light: #0f766e;
+  --surface-dark: #193e37;
+  --surface-alt-light: #efe5e8;
+  --surface-alt-dark: #341e2c;
+  --surface-elevated-light: #faf6f0;
+  --surface-elevated-dark: #204a42;
+  --text-light: #122420;
+  --text-dark: #f9faf8;
+  --text-muted-light: #35504a;
+  --text-muted-dark: #e6ebe9;
+  --primary-light: #0f685c;
+  --primary-dark: #6ee7b7;
+  --primary-soft-light: #e5f4f1;
+  --primary-soft-dark: #1e4b42;
+  --gold-light: #7c3f0d;
+  --gold-dark: #f3c169;
+  --gold-bright-light: #b45309;
+  --gold-bright-dark: #fbbf24;
+  --gold-soft-light: #fdf2e6;
+  --gold-soft-dark: #4a3123;
+  --border-light: #e2d8d5;
+  --border-dark: #27534a;
+  --border-strong-light: #cbb5ad;
+  --border-strong-dark: #3d7569;
+  --btn-bg-dark: #20473f;
+  --btn-border-dark: #32665b;
+  --btn-hover-bg-dark: #29594f;
+  --btn-hover-border-dark: #6ee7b7;
+  --btn-active-bg-light: #0f685c;
   --btn-active-bg-dark: #0d9488;
-  --btn-active-border-light: #0f766e;
-  --btn-active-border-dark: #5eead4;
+  --btn-active-border-light: #0f685c;
+  --btn-active-border-dark: #99f6e4;
   --btn-active-text-light: #ffffff;
   --btn-active-text-dark: #ffffff;
+  --topbar-crown: #0f766e;
+  --topbar-surface: linear-gradient(90deg, rgba(246, 250, 248, 0.95) 0%, rgba(251, 244, 246, 0.95) 60%, rgba(245, 249, 247, 0.95) 100%);
+}
+:root[data-theme="dark"] {
+  --topbar-crown: #e8a87c;
+  --topbar-surface: linear-gradient(90deg, rgba(20, 51, 45, 0.94) 0%, rgba(44, 26, 38, 0.94) 100%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) {
+    --topbar-crown: #e8a87c;
+    --topbar-surface: linear-gradient(90deg, rgba(20, 51, 45, 0.94) 0%, rgba(44, 26, 38, 0.94) 100%);
+  }
+}
+
+/* Dark Hero Text Readability over Bright Masjid Al-Bukhary */
+:root[data-theme="dark"] .hero :is(.hero-title, .hero-ar, .hero-subtitle, .hero-credit-pill),
+:root:not([data-theme="light"]):not([data-theme="sepia"]) .hero :is(.hero-title, .hero-ar, .hero-subtitle, .hero-credit-pill) {
+  text-shadow: 0 2px 10px rgba(8, 22, 18, 0.92), 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+:root[data-theme="dark"] .hero .hero-kicker,
+:root:not([data-theme="light"]):not([data-theme="sepia"]) .hero .hero-kicker {
+  background: rgba(16, 42, 36, 0.78);
+  border-color: rgba(243, 193, 105, 0.45);
+  color: #fde68a;
+}
+:root[data-theme="dark"] .hero .hero-title-accent,
+:root:not([data-theme="light"]):not([data-theme="sepia"]) .hero .hero-title-accent {
+  color: #f3c169;
+}
+:root[data-theme="dark"] .hero .hero-ar,
+:root:not([data-theme="light"]):not([data-theme="sepia"]) .hero .hero-ar {
+  color: #a7f3d0;
+}
+:root[data-theme="dark"] .hero .hero-subtitle,
+:root:not([data-theme="light"]):not([data-theme="sepia"]) .hero .hero-subtitle {
+  color: #f4f5f2;
 }
 
 /* Light Theme */
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) .topbar,
 :root[data-theme="light"] .topbar,
 [data-theme="light"] .topbar {
-  background: linear-gradient(90deg, rgba(242, 248, 247, 0.95) 0%, rgba(239, 236, 246, 0.95) 100%);
-  border-bottom-color: rgba(15, 118, 110, 0.18);
+  background: linear-gradient(90deg, rgba(245, 250, 248, 0.95) 0%, rgba(250, 241, 244, 0.95) 100%);
+  border-bottom-color: rgba(15, 104, 92, 0.20);
 }
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) .reader-article,
 :root[data-theme="light"] .reader-article,
 [data-theme="light"] .reader-article {
-  background: linear-gradient(160deg, rgba(255, 253, 249, 0.97) 0%, rgba(245, 250, 249, 0.96) 100%);
-  border-color: rgba(15, 118, 110, 0.18);
+  background: linear-gradient(160deg, rgba(255, 253, 249, 0.97) 0%, rgba(246, 250, 248, 0.96) 100%);
+  border-color: rgba(15, 104, 92, 0.20);
 }
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) #readerSidebar,
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) .reader-sidebar,
@@ -4058,16 +4133,16 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
 [data-theme="light"] #readerSidebar,
 :root[data-theme="light"] .reader-sidebar,
 [data-theme="light"] .reader-sidebar {
-  background: linear-gradient(180deg, rgba(229, 224, 240, 0.97) 0%, rgba(219, 213, 234, 0.98) 100%);
-  border-color: rgba(109, 40, 217, 0.20);
-  color: #251a3d;
+  background: linear-gradient(180deg, rgba(243, 231, 236, 0.97) 0%, rgba(235, 220, 226, 0.98) 100%);
+  border-color: rgba(157, 23, 77, 0.20);
+  color: #361926;
 }
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) #readerSidebar .sidebar-search,
 :root[data-theme="light"] #readerSidebar .sidebar-search,
 [data-theme="light"] #readerSidebar .sidebar-search {
   background: rgba(255, 255, 255, 0.94);
-  border-color: rgba(109, 40, 217, 0.20);
-  color: #251a3d;
+  border-color: rgba(157, 23, 77, 0.20);
+  color: #361926;
 }
 
 /* Sepia Theme */
@@ -4090,77 +4165,77 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
   border-color: rgba(140, 96, 56, 0.28);
 }
 
-/* Dark Theme (Eye-Friendly Calm Matte Two-Tone) */
+/* Dark Theme (Harum & Segar Two-Tone: Botanical Emerald + Muted Dusk Rose-Burgundy) */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]):not([data-theme="sepia"]) .topbar {
-    background: linear-gradient(90deg, rgba(20, 42, 46, 0.94) 0%, rgba(36, 28, 46, 0.94) 100%);
-    border-bottom-color: rgba(110, 196, 190, 0.22);
+    background: linear-gradient(90deg, rgba(20, 51, 45, 0.94) 0%, rgba(44, 26, 38, 0.94) 100%);
+    border-bottom-color: rgba(243, 193, 105, 0.24);
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) .reader-article {
-    background: linear-gradient(160deg, rgba(22, 48, 52, 0.94) 0%, rgba(17, 38, 42, 0.96) 100%);
-    border-color: rgba(110, 196, 190, 0.22);
+    background: linear-gradient(160deg, rgba(25, 62, 55, 0.93) 0%, rgba(19, 49, 43, 0.95) 100%);
+    border-color: rgba(110, 231, 183, 0.22);
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar,
   :root:not([data-theme="light"]):not([data-theme="sepia"]) .reader-sidebar {
-    background: linear-gradient(180deg, rgba(44, 33, 54, 0.96) 0%, rgba(34, 25, 42, 0.98) 100%);
-    border-color: rgba(196, 168, 224, 0.22);
-    color: #f1edf6;
+    background: linear-gradient(180deg, rgba(52, 30, 44, 0.95) 0%, rgba(39, 21, 32, 0.97) 100%);
+    border-color: rgba(243, 193, 105, 0.22);
+    color: #f6eef2;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-search {
-    background: rgba(22, 16, 28, 0.84);
-    border-color: rgba(196, 168, 224, 0.22);
-    color: #f3f6f8;
+    background: rgba(25, 13, 21, 0.84);
+    border-color: rgba(243, 193, 105, 0.24);
+    color: #f8fafc;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-chap-btn {
-    background: rgba(60, 44, 74, 0.78);
-    border-color: rgba(196, 168, 224, 0.22);
-    color: #e9ddf6;
+    background: rgba(74, 42, 60, 0.80);
+    border-color: rgba(243, 193, 105, 0.24);
+    color: #fde68a;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-sub-btn {
-    color: #f1edf6;
+    color: #f6eef2;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-sub-btn:hover {
-    background: rgba(196, 168, 224, 0.14);
-    color: #f8fafc;
+    background: rgba(243, 193, 105, 0.14);
+    color: #ffffff;
   }
 }
 :root[data-theme="dark"] .topbar,
 [data-theme="dark"] .topbar {
-  background: linear-gradient(90deg, rgba(20, 42, 46, 0.94) 0%, rgba(36, 28, 46, 0.94) 100%);
-  border-bottom-color: rgba(110, 196, 190, 0.22);
+  background: linear-gradient(90deg, rgba(20, 51, 45, 0.94) 0%, rgba(44, 26, 38, 0.94) 100%);
+  border-bottom-color: rgba(243, 193, 105, 0.24);
 }
 :root[data-theme="dark"] .reader-article,
 [data-theme="dark"] .reader-article {
-  background: linear-gradient(160deg, rgba(22, 48, 52, 0.94) 0%, rgba(17, 38, 42, 0.96) 100%);
-  border-color: rgba(110, 196, 190, 0.22);
+  background: linear-gradient(160deg, rgba(25, 62, 55, 0.93) 0%, rgba(19, 49, 43, 0.95) 100%);
+  border-color: rgba(110, 231, 183, 0.22);
 }
 :root[data-theme="dark"] #readerSidebar,
 [data-theme="dark"] #readerSidebar,
 :root[data-theme="dark"] .reader-sidebar,
 [data-theme="dark"] .reader-sidebar {
-  background: linear-gradient(180deg, rgba(44, 33, 54, 0.96) 0%, rgba(34, 25, 42, 0.98) 100%);
-  border-color: rgba(196, 168, 224, 0.22);
-  color: #f1edf6;
+  background: linear-gradient(180deg, rgba(52, 30, 44, 0.95) 0%, rgba(39, 21, 32, 0.97) 100%);
+  border-color: rgba(243, 193, 105, 0.22);
+  color: #f6eef2;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-search,
 [data-theme="dark"] #readerSidebar .sidebar-search {
-  background: rgba(22, 16, 28, 0.84);
-  border-color: rgba(196, 168, 224, 0.22);
-  color: #f3f6f8;
+  background: rgba(25, 13, 21, 0.84);
+  border-color: rgba(243, 193, 105, 0.24);
+  color: #f8fafc;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-chap-btn,
 [data-theme="dark"] #readerSidebar .sidebar-chap-btn {
-  background: rgba(60, 44, 74, 0.78);
-  border-color: rgba(196, 168, 224, 0.22);
-  color: #e9ddf6;
+  background: rgba(74, 42, 60, 0.80);
+  border-color: rgba(243, 193, 105, 0.24);
+  color: #fde68a;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-sub-btn,
 [data-theme="dark"] #readerSidebar .sidebar-sub-btn {
-  color: #f1edf6;
+  color: #f6eef2;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-sub-btn:hover,
 [data-theme="dark"] #readerSidebar .sidebar-sub-btn:hover {
-  background: rgba(196, 168, 224, 0.14);
-  color: #f8fafc;
+  background: rgba(243, 193, 105, 0.14);
+  color: #ffffff;
 }
-/* === END_TWO_TONE_MAIN_SIDEBAR_CALM_V4 === */
+/* === END_TWO_TONE_MAIN_SIDEBAR_HARUM_V5 === */

@@ -1,17 +1,16 @@
-const CACHE_NAME = 'abir-al-way-v7-calm1-infaqmodal';
+const CACHE_NAME = 'abir-al-way-v9-harum2';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
-  './styles.css?v=7_calm1',
+  './styles.css?v=9_harum2',
   './app.js',
   './data.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/maskable-512.png',
-  './images/hero-bg.jpg',
-  './images/hero-bg-dark.jpg',
+  './images/Masjid_Bukhari_Harum.jpg',
   './images/sidebar-aura-dark.svg',
   './images/sidebar-aura-light.svg',
   './images/sidebar-shamsah-aura.svg',
